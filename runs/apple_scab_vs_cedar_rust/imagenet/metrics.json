@@ -1,0 +1,11 @@
+{
+  "accuracy": 0.9782608695652174,
+  "macro_precision": 0.9791666666666667,
+  "macro_recall": 0.9782608695652174,
+  "macro_f1": 0.9782505910165484,
+  "roc_auc_Apple___Apple_scab": 1.0,
+  "roc_auc_Apple___Cedar_apple_rust": 1.0,
+  "best_epoch": 5,
+  "training_seconds": 333.38,
+  "pretrained": true
+}

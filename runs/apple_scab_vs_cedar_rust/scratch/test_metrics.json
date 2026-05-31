@@ -1,0 +1,8 @@
+{
+  "accuracy": 0.8478260869565217,
+  "macro_precision": 0.8833333333333333,
+  "macro_recall": 0.8478260869565217,
+  "macro_f1": 0.8442186744073537,
+  "roc_auc_Apple___Apple_scab": 0.9905482041587902,
+  "roc_auc_Apple___Cedar_apple_rust": 0.9905482041587902
+}

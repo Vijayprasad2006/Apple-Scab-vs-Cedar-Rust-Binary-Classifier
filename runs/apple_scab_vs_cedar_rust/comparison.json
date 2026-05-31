@@ -1,0 +1,29 @@
+{
+  "runs": [
+    {
+      "experiment": "scratch",
+      "accuracy": 0.8478260869565217,
+      "macro_precision": 0.8833333333333333,
+      "macro_recall": 0.8478260869565217,
+      "macro_f1": 0.8442186744073537,
+      "roc_auc_Apple___Apple_scab": 0.9905482041587902,
+      "roc_auc_Apple___Cedar_apple_rust": 0.9905482041587902,
+      "best_epoch": 5,
+      "training_seconds": 434.7,
+      "pretrained": false
+    },
+    {
+      "experiment": "imagenet",
+      "accuracy": 0.9782608695652174,
+      "macro_precision": 0.9791666666666667,
+      "macro_recall": 0.9782608695652174,
+      "macro_f1": 0.9782505910165484,
+      "roc_auc_Apple___Apple_scab": 1.0,
+      "roc_auc_Apple___Cedar_apple_rust": 1.0,
+      "best_epoch": 5,
+      "training_seconds": 333.38,
+      "pretrained": true
+    }
+  ],
+  "accuracy_gap_imagenet_minus_scratch": 0.13043478260869568
+}

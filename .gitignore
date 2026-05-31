@@ -4,7 +4,6 @@ __pycache__/
 .venv/
 data/raw/
 data/processed/
-runs/
 *.pt
 *.pth
 

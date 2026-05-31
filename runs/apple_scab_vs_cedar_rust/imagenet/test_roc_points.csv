@@ -1,0 +1,9 @@
+class_name,false_positive_rate,true_positive_rate,threshold,auc
+Apple___Apple_scab,0.0,0.0,inf,1.0
+Apple___Apple_scab,0.0,0.043478260869565216,0.999672532081604,1.0
+Apple___Apple_scab,0.0,1.0,0.3600960373878479,1.0
+Apple___Apple_scab,1.0,1.0,3.7530822737608105e-05,1.0
+Apple___Cedar_apple_rust,0.0,0.0,inf,1.0
+Apple___Cedar_apple_rust,0.0,0.043478260869565216,0.9999624490737915,1.0
+Apple___Cedar_apple_rust,0.0,1.0,0.9898257851600647,1.0
+Apple___Cedar_apple_rust,1.0,1.0,0.0003274956252425909,1.0
