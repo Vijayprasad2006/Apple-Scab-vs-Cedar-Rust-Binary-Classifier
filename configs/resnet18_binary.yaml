@@ -1,0 +1,42 @@
+project:
+  name: apple_scab_vs_cedar_rust
+  seed: 42
+  raw_data_dir: data/raw
+  processed_data_dir: data/processed/apple_scab_vs_cedar_rust
+  output_dir: runs/apple_scab_vs_cedar_rust
+
+classes:
+  Apple___Apple_scab: Apple___Apple_scab
+  Apple___Cedar_apple_rust: Apple___Cedar_apple_rust
+
+split:
+  train: 0.7
+  val: 0.15
+  test: 0.15
+
+image:
+  size: 224
+  mean: [0.485, 0.456, 0.406]
+  std: [0.229, 0.224, 0.225]
+
+training:
+  epochs: 5
+  batch_size: 32
+  num_workers: 2
+  learning_rate: 0.0003
+  weight_decay: 0.0001
+  label_smoothing: 0.03
+  patience: 5
+  mixed_precision: true
+  freeze_backbone_epochs: 2
+
+experiments:
+  scratch:
+    enabled: true
+    pretrained: false
+  imagenet:
+    enabled: true
+    pretrained: true
+
+debug:
+  max_images_per_class: 150
